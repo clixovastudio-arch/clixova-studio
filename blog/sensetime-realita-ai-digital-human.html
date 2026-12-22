@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SenseTime Realita: Real-Time AI Digital Human Video You Can Steer Live | Clixova Studio Blog</title>
+<meta name="description" content="SenseTime&#x27;s Realita is a real-time AI digital human model that builds a talking avatar video from one reference image and a text prompt — and lets you…">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://www.clixovastudio.in/blog/sensetime-realita-ai-digital-human.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Clixova Studio">
+<meta property="og:title" content="SenseTime Realita: Real-Time AI Digital Human Video You Can Steer Live"><meta property="og:description" content="SenseTime&#x27;s Realita is a real-time AI digital human model that builds a talking avatar video from one reference image and a text prompt — and lets you…">
+<meta property="og:url" content="https://www.clixovastudio.in/blog/sensetime-realita-ai-digital-human.html"><meta property="og:image" content="https://www.clixovastudio.in/blog/images/sensetime-realita-ai-digital-human-1.webp">
+<meta property="article:published_time" content="2026-12-14"><meta property="article:section" content="China · SenseTime — SenseNova Realita (open source)">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="SenseTime Realita: Real-Time AI Digital Human Video You Can Steer Live">
+<meta name="twitter:description" content="SenseTime&#x27;s Realita is a real-time AI digital human model that builds a talking avatar video from one reference image and a text prompt — and lets you…"><meta name="twitter:image" content="https://www.clixovastudio.in/blog/images/sensetime-realita-ai-digital-human-1.webp">
+<link rel="icon" type="image/png" href="../favicon-48x48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;500;600&family=Archivo:wght@700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "SenseTime Realita: Real-Time AI Digital Human Video You Can Steer Live", "description": "SenseTime's Realita is a real-time AI digital human model that builds a talking avatar video from one reference image and a text prompt — and lets you…", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": "https://www.clixovastudio.in/blog/images/sensetime-realita-ai-digital-human-1.webp", "mainEntityOfPage": "https://www.clixovastudio.in/blog/sensetime-realita-ai-digital-human.html", "author": {"@type": "Organization", "name": "Clixova Studio", "url": "https://www.clixovastudio.in/"}, "publisher": {"@type": "Organization", "name": "Clixova Studio", "url": "https://www.clixovastudio.in/"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#06070d;color:#f4f5fb;font-family:Barlow,Arial,sans-serif;font-weight:300}
+a{color:#38c8ff}header{position:sticky;top:0;background:rgba(6,7,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1);z-index:5}
+.bar{max-width:1120px;margin:auto;padding:16px 22px;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.logo{font-family:Archivo,Arial,sans-serif;font-weight:700;font-size:1.25rem;color:#fff;text-decoration:none}.logo b{background:linear-gradient(100deg,#2f7bff,#8b3dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}nav a{color:#e8eaf5;text-decoration:none;font-weight:500}nav a:hover{color:#38c8ff}
+main{max-width:920px;margin:auto;padding:44px 22px 70px}.kicker{letter-spacing:.16em;text-transform:uppercase;color:#38c8ff;font-weight:600;font-size:.85rem}
+h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;font-weight:500;margin:14px 0}
+.meta{color:#8b90a9}.hero{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:center;background:linear-gradient(150deg,#0d1436,#070b22);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:26px;margin:28px 0}
+.hero p{font-size:1.16rem;line-height:1.65;color:#d7daea;margin:0}.agent-face{width:100%;height:auto}
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.toc a{border:1px solid rgba(56,200,255,.45);border-radius:999px;padding:8px 14px;text-decoration:none}
+article p,article li{font-size:1.1rem;line-height:1.72;color:#c9cddd}article h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:2rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:38px 0 8px;color:#fff}
+.blog-img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,.12);margin:28px 0}
+.cta{background:linear-gradient(100deg,#2f7bff,#8b3dff);border-radius:16px;padding:28px;margin:44px 0;color:#fff}.cta h2{margin-top:0}.cta p{color:#fff}.cta a{display:inline-block;background:#fff;color:#101324;font-weight:700;padding:12px 20px;border-radius:999px;text-decoration:none;margin-right:10px}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.related a{background:#101324;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:18px;text-decoration:none;color:#f4f5fb;font-weight:500}
+footer{border-top:1px solid rgba(255,255,255,.1);padding:28px 22px;text-align:center;color:#8b90a9}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.agent-face{max-width:280px;margin:auto}nav{margin-left:0}}
+</style></head><body>
+<header><div class="bar"><a class="logo" href="../"><b>C</b>lixovaStudio</a>
+<nav><a href="../#home">Home</a><a href="../#services">Services</a><a href="../#pricing">Pricing</a><a href="../#blog">Blog</a><a href="../#work">Films</a><a href="../#contact">Contact</a></nav></div></header>
+<main>
+<p class="kicker">Trending now · China · SenseTime — SenseNova Realita (open source)</p>
+<h1>SenseTime Realita: Real-Time AI Digital Human Video You Can Steer Live</h1>
+<p class="meta"><time datetime="2026-12-14">14 December 2026</time> · Clixova Studio Blog · AI Content Developer &amp; Agentic AI</p>
+<div class="hero"><div><p><strong>60-second summary:</strong> SenseTime&#x27;s Realita is a real-time AI digital human model that builds a talking avatar video from one reference image and a text prompt — and lets you change what that avatar does while the video is still being generated. The open-source SenseNova Realita release from China was announced on 11 December 2026 and reported on 14 December 2026.</p></div><svg class="agent-face" viewBox="0 0 320 240" role="img" aria-label="Original Clixova cartoon AI agent character" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b3dff"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+<circle cx="160" cy="118" r="96" fill="url(#g11)" opacity=".18"/>
+<line x1="160" y1="38" x2="160" y2="66" stroke="#8b3dff" stroke-width="7" stroke-linecap="round"/><circle cx="160" cy="30" r="11" fill="#ec4899"/>
+<rect x="72" y="64" width="176" height="132" rx="52" fill="#101324" stroke="url(#g11)" stroke-width="5"/>
+<rect x="52" y="108" width="24" height="52" rx="12" fill="url(#g11)"/><rect x="244" y="108" width="24" height="52" rx="12" fill="url(#g11)"/>
+<circle cx="126" cy="118" r="13" fill="#fff"/><circle cx="194" cy="118" r="13" fill="#fff"/>
+<circle cx="129" cy="121" r="6" fill="#101324"/><circle cx="197" cy="121" r="6" fill="#101324"/>
+<path d="M132 158 Q160 180 188 158" fill="none" stroke="#38c8ff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="104" cy="146" r="9" fill="#ec4899" opacity=".65"/><circle cx="216" cy="146" r="9" fill="#ec4899" opacity=".65"/>
+<path d="M238 176 Q238 204 204 206" fill="none" stroke="#8b3dff" stroke-width="6" stroke-linecap="round"/><circle cx="198" cy="206" r="8" fill="#ec4899"/>
+<g font-family="Arial,sans-serif"><rect x="222" y="22" width="82" height="44" rx="20" fill="#fff"/><path d="M238 62 L228 82 L254 64" fill="#fff"/><text x="263" y="52" text-anchor="middle" font-size="24" fill="#101324">◉</text></g>
+</svg></div>
+<div class="toc" aria-label="In this article"><a href="#what-changed">What changed</a><a href="#how-this-type-of-video-is-made">How this type of video is made</a></div>
+<article>
+
+        <p>SenseTime's Realita is a real-time AI digital human model that builds a talking avatar video from one reference image and a text prompt — and lets you change what that avatar does while the video is still being generated. The open-source SenseNova Realita release from China was announced on 11 December 2026 and reported on 14 December 2026.</p>
+<img class="blog-img" src="images/sensetime-realita-ai-digital-human-1.webp" width="900" height="506" alt="Real-time AI digital human presenter in a blue and purple virtual studio" loading="lazy">
+        <h2 id="what-changed">What changed</h2>
+        <p>Instead of producing a fixed clip in one pass, Realita generates audio-synced digital human video live, in a sequence of short segments. Because new motion instructions can be given during generation, an avatar's actions can shift mid-stream without starting the video over. It can also animate a presenter from an audio track, and generate both speech and video from written text together with a reference voice. SenseTime has published the model weights and inference code on GitHub under an Apache-2.0 licence, so developers can run and build on it themselves.</p>
+        <img class="blog-img" src="images/sensetime-realita-ai-digital-human-2.webp" width="900" height="506" alt="Operator steering a live AI digital human presenter from a control room" loading="lazy">
+<h2 id="how-this-type-of-video-is-made">How this type of video is made</h2>
+        <ol class="entry-steps">
+          <li>Choose one clear reference photo of the presenter.</li>
+          <li>Write the script or prompt, and decide on the voice to use.</li>
+          <li>Generate the live digital-human video in short segments.</li>
+          <li>Give fresh motion or expression instructions mid-stream to change what the avatar does.</li>
+          <li>Record the stream, trim and caption it, then publish it as a reel, explainer or ad.</li>
+        </ol>
+        <p>Thinking about an AI presenter or influencer for your business? See Clixova Studio's <a href="../#services">AI video services</a> and <a href="../#pricing">pricing</a>.</p>
+        <p class="entry-source"><a href="https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/" target="_blank" rel="noopener">Source: TechNode, 14 December 2026</a></p>
+</article>
+<div class="cta"><h2>Want this for your business?</h2>
+<p>Clixova Studio makes cinematic AI video ads and 24x7 WhatsApp AI agents for businesses — so customers get a reply even at midnight.</p>
+<a href="https://wa.me/919425751480?text=Hello%20Clixova%20Studio%2C%20I%20want%20to%20start%20a%20project." target="_blank" rel="noopener">WhatsApp Clixova Studio</a>
+<a href="../#pricing">See pricing</a></div>
+<h2>More trending AI stories</h2><div class="related"><a href="ai-ad-agent-fastlane-senna.html">AI Ad Agent: Fastlane Senna Turns One Website URL Into Thousands of AI Video Ads</a><a href="ai-video-editing-insta360-moments-pro.html">AI Video Editing in 1 Minute: Insta360 Moments Pro Uses an AI Agent to Edit Hours of Footage</a><a href="chatgpt-for-marketing-ai-marketing-agent.html">ChatGPT for Marketing: AI Marketing Agent That Plans Campaigns and Creates Ads and Video</a></div>
+<p><a href="../#blog">← All Clixova Studio Blog articles</a></p>
+</main>
+<footer>Clixova Studio · AI Powered Content Development · <a href="https://www.clixovastudio.in/">www.clixovastudio.in</a> · Call +91 88395 31480</footer>
+</body></html>
