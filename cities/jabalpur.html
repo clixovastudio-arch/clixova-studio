@@ -29,13 +29,39 @@ footer{background:#02030a;border-top:1px solid rgba(255,255,255,.1);padding:34px
 .foot-contact address{font-style:normal}
 @media(max-width:1000px){.foot-contact{grid-template-columns:1fr 1fr 1.4fr}.foot-contact .office{grid-column:span 2}}
 @media(max-width:620px){.foot-follow{margin-left:0}.foot-contact{grid-template-columns:1fr 1fr;gap:16px 20px}.foot-contact .office{grid-column:1/-1}}
+
+/* Clixova friendly chat agent */
+.cx-chat-launcher{position:fixed;right:20px;bottom:20px;z-index:9998;display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:13px 18px;background:linear-gradient(120deg,#2f7bff,#8b3dff);color:#fff;font:800 .95rem Inter,Arial,sans-serif;cursor:pointer;box-shadow:0 18px 45px rgba(80,50,255,.48)}
+.cx-chat-launcher:hover{transform:translateY(-2px)}
+.cx-chat-dot{width:10px;height:10px;border-radius:50%;background:#35f29a;box-shadow:0 0 0 5px rgba(53,242,154,.18)}
+.cx-chat{position:fixed;right:20px;bottom:86px;z-index:9999;width:min(390px,calc(100vw - 28px));height:min(620px,calc(100dvh - 112px));display:none;flex-direction:column;overflow:hidden;border-radius:26px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(165deg,#101736,#070918 58%,#160b33);color:#f5f6ff;box-shadow:0 32px 90px rgba(0,0,0,.65);font-family:Inter,Barlow,Arial,sans-serif}
+.cx-chat.open{display:flex}
+.cx-head{display:flex;align-items:center;gap:12px;padding:16px 18px;background:linear-gradient(120deg,rgba(47,123,255,.32),rgba(139,61,255,.36));border-bottom:1px solid rgba(255,255,255,.13)}
+.cx-head img{height:30px;width:auto;max-width:150px;object-fit:contain}
+.cx-head-text{flex:1;min-width:0}.cx-head b{display:block;font-size:1rem}.cx-head span{font-size:.82rem;color:#c9f7df}
+.cx-close{border:0;background:rgba(255,255,255,.1);color:#fff;width:36px;height:36px;border-radius:50%;font-size:1.25rem;cursor:pointer}
+.cx-msgs{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:11px;scroll-behavior:smooth}
+.cx-msg{max-width:86%;padding:12px 14px;border-radius:18px;line-height:1.5;font-size:.95rem;white-space:pre-line}
+.cx-bot{align-self:flex-start;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.11);border-bottom-left-radius:6px}
+.cx-user{align-self:flex-end;background:linear-gradient(120deg,#2f7bff,#8b3dff);border-bottom-right-radius:6px}
+.cx-typing{align-self:flex-start;color:#b9c2ef;font-size:.85rem;padding:4px 8px}
+.cx-quick{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 12px}
+.cx-quick button{border:1px solid rgba(69,207,255,.45);background:rgba(47,123,255,.13);color:#dff6ff;border-radius:999px;padding:9px 12px;font:700 .86rem Inter,Arial,sans-serif;cursor:pointer}
+.cx-quick button:hover{background:rgba(139,61,255,.32)}
+.cx-form{display:flex;gap:9px;padding:13px;border-top:1px solid rgba(255,255,255,.12);background:rgba(0,0,0,.22)}
+.cx-form input{flex:1;min-width:0;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;padding:12px 15px;font:inherit;outline:none}
+.cx-form input::placeholder{color:#aeb4d2}
+.cx-send{border:0;border-radius:999px;padding:0 18px;background:linear-gradient(120deg,#2f7bff,#8b3dff);color:#fff;font-weight:900;cursor:pointer}
+.cx-wa{display:block;margin:0 16px 14px;text-align:center;text-decoration:none;background:#22c55e;color:#fff;font-weight:900;border-radius:999px;padding:14px 16px;box-shadow:0 14px 34px rgba(34,197,94,.3)}
+.cx-note{padding:0 18px 14px;color:#9aa3c7;font-size:.76rem;text-align:center}
+@media(max-width:520px){.cx-chat{right:14px;bottom:82px}.cx-chat-launcher{right:14px;bottom:16px}}
 </style></head>
 <body><header><div class="bar"><a class="brand" href="../"><img src="clixovastudio-logo.png" alt="ClixovaStudio" width="2000" height="276"></a><nav><a href="../#home">Home</a><a href="../#services">Services</a><a href="../#pricing">Pricing</a><a href="../#blog">Blog</a><a href="../#work">Films</a><a href="jabalpur.html" aria-current="page">Locations</a><a href="../#contact">Contact</a></nav></div></header>
 <main><section class="hero"><div class="wrap"><div class="hero-grid"><div><span class="badge">Education & services hub · Madhya Pradesh</span><p class="kicker">AI Content Development & Agentic AI</p><h1>AI video production in <span class="grad">Jabalpur</span> for institutions and ambitious businesses</h1><p class="lead">ClixovaStudio creates cinematic AI films, reels, education content and intelligent WhatsApp agents for Jabalpur schools, coaching institutes, showrooms, clinics and retail brands.</p><a class="btn" href="https://wa.me/919425751480?text=Hello%20ClixovaStudio%2C%20I%20am%20from%20Jabalpur.%20Please%20share%20a%20sample%20for%20my%20business.">WhatsApp a sample request</a><a class="btn ghost" href="tel:+918839531480">Call +91 88395 31480</a></div><img class="hero-img" src="images/jabalpur-hero.webp" alt="Premium business customers in Jabalpur, Madhya Pradesh" width="1280" height="720" fetchpriority="high"></div>
 <div class="stats"><div class="stat"><b>2 sec</b><span>hook-first opening</span></div><div class="stat"><b>24x7</b><span>WhatsApp agent replies</span></div><div class="stat"><b>2–3 days</b><span>typical reel delivery</span></div><div class="stat"><b>50%</b><span>advance to begin</span></div></div></div></section>
 <section><div class="wrap split"><div><p class="kicker">Built for how Jabalpur buys</p><h2>Premium content, without a premium shoot schedule</h2><p class="muted">Jabalpur customers research carefully—especially for education, healthcare and high-value purchases. Parents watch campus videos, patients check clinic information, and families compare vehicles online. Clear, premium content answers questions before your team picks up the phone.</p><p class="muted">People search for video production in Jabalpur, reel maker in Jabalpur, school admission video, AI video agency and WhatsApp AI agent. We answer that intent with the actual product: cinematic AI content and an intelligent agent—not generic marketing promises.</p></div><img src="images/jabalpur-studio-1.webp" alt="ClixovaStudio cinematic AI video production workspace" loading="lazy" width="960" height="640"></div></section>
 <section><div class="wrap"><p class="kicker">Who we help in Jabalpur</p><h2>Content and agents for high-trust purchases</h2><div class="grid"><article class="card"><p class="num">01</p><h3>Schools &amp; coaching</h3><p>Campus films, faculty-led education content, admission reels and parent enquiry support.</p></article><article class="card"><p class="num">02</p><h3>Healthcare</h3><p>Clinic introduction films, appointment information and follow-up reminders.</p></article><article class="card"><p class="num">03</p><h3>Automobile &amp; retail</h3><p>Launch films and product stories with instant WhatsApp lead capture.</p></article><article class="card"><p class="num">04</p><h3>Real estate</h3><p>Location, lifestyle and project-progress films for serious buyers.</p></article><article class="card"><p class="num">05</p><h3>Hospitality &amp; events</h3><p>Venue, wedding and celebration films with a cinematic finish.</p></article><article class="card"><p class="num">06</p><h3>Professional services</h3><p>Trust-building explainer films and agents for routine enquiries.</p></article></div></div></section>
-<section><div class="wrap split"><img src="images/jabalpur-studio-2.webp" alt="Business owner receiving instant customer replies through an AI agent" loading="lazy" width="960" height="640"><div><p class="kicker">Video brings attention. Agent protects it.</p><h2>Never let a ready customer wait until morning</h2><p class="muted">A reel can create interest at 11 p.m. Your WhatsApp agent can answer, collect the customer’s name and number, and prepare the next step while your team rests. Price, discount, loan or medical commitments are never promised by the agent; sensitive questions are routed to your team.</p><a class="btn" href="https://wa.me/919425751480?text=Hello%20ClixovaStudio%2C%20I%20want%20a%20WhatsApp%20AI%20agent%20for%20my%20Jabalpur%20business.">Discuss my agent</a></div></div></section>
+<section><div class="wrap split"><img src="images/jabalpur-studio-2.webp" alt="Business owner receiving instant customer replies through an AI agent" loading="lazy" width="960" height="640"><div><p class="kicker">Video brings attention. Agent protects it.</p><h2>Never let a ready customer wait until morning</h2><p class="muted">A reel can create interest at 11 p.m. Your WhatsApp agent can answer, collect the customer’s name and number, and prepare the next step while your team rests. Price, discount, loan or medical commitments are never promised by the agent; sensitive questions are routed to your team.</p><button class="btn" type="button" data-cx-open style="border:0;cursor:pointer;font-family:inherit">Chat with Clixova Agent</button></div></div></section>
 <section><div class="wrap"><p class="kicker">Simple process</p><h2>From idea to enquiry in four steps</h2><div class="process"><div class="card"><p class="num">STEP 01</p><h3>Share your goal</h3><p>Send your product, offer or admission goal on WhatsApp.</p></div><div class="card"><p class="num">STEP 02</p><h3>Approve the concept</h3><p>We agree the hook, story, price and delivery date first.</p></div><div class="card"><p class="num">STEP 03</p><h3>Receive the film</h3><p>Your reel or film arrives ready for WhatsApp and social platforms.</p></div><div class="card"><p class="num">STEP 04</p><h3>Add the agent</h3><p>Turn viewers into conversations with instant, guarded replies.</p></div></div></div></section>
 <section><div class="wrap"><p class="kicker">Transparent starting prices</p><h2>Start small. Look premium from day one.</h2><div class="grid"><div class="card"><h3>Cinematic Reel</h3><p class="price">₹1,000+</p><p>Typical business reel ₹3,000. Four-reel pack ₹8,000–₹10,000.</p></div><div class="card"><h3>Premium Brand Film</h3><p class="price">₹12,000+</p><p>For showrooms, institutions, launches and established brands.</p></div><div class="card"><h3>WhatsApp AI Agent</h3><p class="price">₹15,000/mo+</p><p>Basic agent ₹15,000/month. Full agent ₹20,000/month.</p></div></div><p class="muted">Final pricing depends on scope and is confirmed before work begins. Every project starts with 50% advance.</p></div></section>
 <section class="faq"><div class="wrap"><p class="kicker">Questions</p><h2>Before you message us</h2><details><summary>How much does a business reel cost in Jabalpur?</summary><p class="muted">Reels start at ₹1,000. A typical cinematic business reel is ₹3,000, and a four-reel pack is ₹8,000–₹10,000. Final pricing is confirmed before work begins, with 50% advance.</p></details><details><summary>Is ClixovaStudio a digital marketing agency in Jabalpur?</summary><p class="muted">No. ClixovaStudio is an AI Content Development and Agentic AI studio. We create cinematic AI videos, reels, ad films, education content and WhatsApp AI agents; we do not sell ad management as our core service.</p></details><details><summary>What can a WhatsApp AI agent do for a Jabalpur business?</summary><p class="muted">It can answer routine questions instantly, share timings and product information, collect names and numbers, support appointments or test-drive enquiries, and send follow-up reminders. Basic agents start at ₹15,000/month and full agents at ₹20,000/month.</p></details><details><summary>How quickly will the video be delivered?</summary><p class="muted">A standard reel is usually delivered on WhatsApp within 2–3 days. Larger brand films take longer, and the delivery date is confirmed at booking.</p></details></div></section>
@@ -58,4 +84,65 @@ footer{background:#02030a;border-top:1px solid rgba(255,255,255,.1);padding:34px
     <div><dt>Website</dt><dd>www.clixovastudio.in</dd></div>
     <div class="office"><dt>Office</dt><dd><address>Audiobook Gallery, Satna, Madhya Pradesh — 485005, India</address></dd></div>
   </dl>
-</div></footer></body></html>
+</div></footer>
+<button class="cx-chat-launcher" type="button" data-cx-open aria-haspopup="dialog"><span class="cx-chat-dot"></span> Chat with Clixova Agent</button>
+<section class="cx-chat" id="cxChat" role="dialog" aria-modal="false" aria-label="Clixova Agent chat" aria-hidden="true">
+  <div class="cx-head"><img src="clixovastudio-logo.png" alt="ClixovaStudio"><div class="cx-head-text"><b>Clixova Agent</b><span>● Online · friendly reply, turant</span></div><button class="cx-close" type="button" data-cx-close aria-label="Close chat">×</button></div>
+  <div class="cx-msgs" id="cxMsgs" aria-live="polite"></div>
+  <div class="cx-quick" id="cxQuick"></div>
+  <a class="cx-wa" id="cxWa" href="https://wa.me/919425751480?text=Hello%20ClixovaStudio%2C%20main%20Jabalpur%20se%20hoon.%20Mujhe%20apne%20business%20ke%20liye%20solution%20chahiye." target="_blank" rel="noopener" hidden>WhatsApp par baat karein →</a>
+  <form class="cx-form" id="cxForm"><input id="cxInput" type="text" autocomplete="off" placeholder="Apni problem likhiye…" aria-label="Message"><button class="cx-send" type="submit">Send</button></form>
+  <div class="cx-note">Starting price hi bataya jayega · Final price/scope team confirm karegi</div>
+</section>
+<script>
+(function(){
+ var city="Jabalpur", started=false, problem="", business="";
+ var panel=document.getElementById('cxChat'), msgs=document.getElementById('cxMsgs'), quick=document.getElementById('cxQuick'), wa=document.getElementById('cxWa'), input=document.getElementById('cxInput');
+ function scroll(){msgs.scrollTop=msgs.scrollHeight;}
+ function add(text,who){var d=document.createElement('div');d.className='cx-msg '+(who==='user'?'cx-user':'cx-bot');d.textContent=text;msgs.appendChild(d);scroll();}
+ function bot(text,delay){var t=document.createElement('div');t.className='cx-typing';t.textContent='Clixova Agent likh raha hai…';msgs.appendChild(t);scroll();setTimeout(function(){t.remove();add(text,'bot');},delay||650);}
+ function setQuick(items){quick.innerHTML='';items.forEach(function(item){var b=document.createElement('button');b.type='button';b.textContent=item.label;b.onclick=function(){choose(item);};quick.appendChild(b);});}
+ function updateWa(){var text='Hello ClixovaStudio, main '+city+' se hoon.'+(business?' Mera business: '+business+'.':'')+(problem?' Meri problem: '+problem+'.':'')+' Mujhe iske liye sahi solution aur sample chahiye.';wa.href='https://wa.me/919425751480?text='+encodeURIComponent(text);wa.hidden=false;}
+ function suggest(key){
+   var s={
+    reply:'Samajh gaya! Customer raat ko message kare aur jawab subah mile, to woh dusri jagah chala jata hai.\n\nSolution: WhatsApp Sales Agent — 24x7 turant jawab, naam-number collect, follow-up reminder. Price/discount/loan par agent vaada nahi karega, woh baat team ko bhejega.\n\nStarting ₹15,000/month basic, ₹20,000/month full.',
+    video:'Bahut badhiya! Aaj customer pehle phone par video dekhta hai, phir shop/showroom aata hai.\n\nSolution: Cinematic AI reel/ad film — pehle 2 second mein hook, bina bade camera shoot ke premium look.\n\nReel ₹1,000 se start, typical business reel ₹3,000, 4-pack ₹8,000–₹10,000.',
+    sales:'Bilkul, yehi sabse badi tension hoti hai — log dekhte hain, par enquiry nahi aati.\n\nSolution combo: pehle cinematic video se attention, phir WhatsApp Agent se turant jawab aur follow-up. Dono milkar viewer ko customer banate hain.',
+    price:'Price simple rakha hai, dost:\n• Reel ₹1,000 se, typical ₹3,000\n• 4-reel pack ₹8,000–₹10,000\n• Brand film ₹12,000 se\n• WhatsApp Agent ₹15,000/month se\n\n50% advance se kaam start hota hai. Final scope team confirm karegi.'
+   }[key]||'Samajh gaya. Is problem ke liye hum pehle chhota, sahi first step suggest karte hain — cinematic AI video, WhatsApp Agent, ya dono ka combo, jo aapke business ko suit kare.';
+   bot(s,700);
+   setTimeout(function(){bot('Ab bas ek click — WhatsApp par apna business naam bhej dijiye, team aapko sample aur sahi plan bhej degi. Der karne se customer rukta nahi, hai na? 😊',650);updateWa();setQuick([{label:'WhatsApp par sample chahiye',key:'wa'},{label:'Aur kuch poochna hai',key:'more'}]);},1500);
+ }
+ function choose(item){
+   add(item.label,'user');quick.innerHTML='';
+   if(item.key==='wa'){updateWa();window.open(wa.href,'_blank','noopener');return;}
+   if(item.key==='more'){bot('Bilkul, poochiye! Video, agent, price ya delivery — jo man mein hai likh dijiye.');return;}
+   problem=item.label;suggest(item.key);
+ }
+ function start(){
+   if(started)return;started=true;
+   bot('Hi hello! 👋 Kaise ho? Aaj ka din kaisa raha?\n\nMain Clixova Agent hoon. '+city+' mein aapke business ko grow karne mein main madad kar sakta hoon.',450);
+   setTimeout(function(){bot('Bataiye, abhi sabse badi problem kya hai?');setQuick([
+     {label:'Customer ko jawab late milta hai',key:'reply'},
+     {label:'Reel / video chahiye',key:'video'},
+     {label:'Enquiry / sales kam hai',key:'sales'},
+     {label:'Price janna hai',key:'price'}
+   ]);},1300);
+ }
+ function open(){panel.classList.add('open');panel.setAttribute('aria-hidden','false');start();setTimeout(function(){input.focus();},80);}
+ function close(){panel.classList.remove('open');panel.setAttribute('aria-hidden','true');}
+ document.querySelectorAll('[data-cx-open]').forEach(function(b){b.addEventListener('click',open);});
+ document.querySelector('[data-cx-close]').addEventListener('click',close);
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+ document.getElementById('cxForm').addEventListener('submit',function(e){
+   e.preventDefault();var v=input.value.trim();if(!v)return;input.value='';add(v,'user');quick.innerHTML='';
+   var low=v.toLowerCase();
+   if(!problem && /(reply|jawab|whatsapp|agent|follow)/.test(low)){problem=v;suggest('reply');}
+   else if(!problem && /(video|reel|film|ad)/.test(low)){problem=v;suggest('video');}
+   else if(!problem && /(price|daam|cost|charge)/.test(low)){problem=v;suggest('price');}
+   else if(!problem && /(sale|enquiry|inquiry|customer|admission)/.test(low)){problem=v;suggest('sales');}
+   else{business=v;bot('Perfect, note kar liya: '+v+'\n\nAb WhatsApp par yehi detail team ko bhej dijiye — sample aur plan turant milega.',650);updateWa();setQuick([{label:'WhatsApp par bhejo',key:'wa'}]);}
+ });
+})();
+</script>
+</body></html>
