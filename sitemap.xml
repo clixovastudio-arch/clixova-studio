@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.clixovastudio.in/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.clixovastudio.in/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.clixovastudio.in/blog/ai-phone-agent-grok-bot.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.clixovastudio.in/blog/ai-agent-video-heygen-computer.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.clixovastudio.in/blog/ai-shopping-agent-amazon-instinct.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -16,9 +16,10 @@
   <url><loc>https://www.clixovastudio.in/blog/pixverse-v7-ai-video.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.clixovastudio.in/blog/kling-4-5-preview-ai-video.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.clixovastudio.in/blog/sensetime-realita-ai-digital-human.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.clixovastudio.in/cities/satna.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.clixovastudio.in/cities/rewa.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.clixovastudio.in/cities/jabalpur.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.clixovastudio.in/cities/bhopal.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.clixovastudio.in/cities/indore.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clixovastudio.in/cities/satna.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.clixovastudio.in/cities/rewa.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clixovastudio.in/cities/jabalpur.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clixovastudio.in/cities/bhopal.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clixovastudio.in/cities/indore.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clixovastudio.in/cities/</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
 </urlset>
