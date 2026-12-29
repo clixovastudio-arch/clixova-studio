@@ -3519,5 +3519,78 @@ summary:hover{color:#aee9ff}
 })();
 </script>
 <script id="pro-rotate-29dec">(function(){var el=document.getElementById('proRotate');if(!el)return;var words=['cinematic AI films','24x7 Agentic AI agents','official WhatsApp automation','brand visibility campaigns'];if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=words[0];return;}var wi=0,ci=words[0].length,del=false;function tick(){var word=words[wi];if(del){ci--;if(ci===0){del=false;wi=(wi+1)%words.length;word=words[wi];}}else{ci++;if(ci===word.length){del=true;el.textContent=word;setTimeout(tick,1700);return;}}el.textContent=word.slice(0,ci);setTimeout(tick,del?34:62);}setTimeout(tick,1700);})();</script>
+
+<style id="clean-premium-29dec">
+/* Clean premium pass 29 Dec: nothing removed — less shown first, detail on tap */
+.tab-panel .wrap{max-width:1120px}
+.tab-panel section{padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px)}
+.sec-head{max-width:760px;margin-bottom:42px}
+.sec-head h2{line-height:1.08;letter-spacing:-.01em}
+.sec-head p,.svc-body p,.founder-copy p,.entry-copy p{line-height:1.75}
+.card,.pkg,.dated-entry,.founder-profile{border-radius:20px}
+.svc-body{padding:26px}
+.svc-body h3{line-height:1.2;margin:10px 0 12px}
+.svc-body p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.svc-body ul{margin-top:16px}
+.svc-body li{line-height:1.55;margin:7px 0}
+.clean-more{display:inline-block;margin-top:14px;padding:0;border:0;background:none;color:#38c8ff;font:600 13px/1.4 inherit;letter-spacing:.04em;cursor:pointer}
+.clean-more:hover{text-decoration:underline}
+.clean-expanded .svc-body p,.clean-expanded p{-webkit-line-clamp:unset;overflow:visible}
+.clean-hidden{display:none!important}
+.clean-showall{display:block;margin:34px auto 0;padding:13px 28px;border:1px solid rgba(56,200,255,.45);border-radius:999px;background:linear-gradient(135deg,rgba(56,200,255,.14),rgba(168,85,247,.16));color:#fff;font:600 14px/1.2 inherit;letter-spacing:.03em;cursor:pointer}
+.clean-showall:hover{border-color:rgba(56,200,255,.85)}
+.dated-entry{margin-bottom:26px;padding:clamp(20px,3vw,34px)}
+.entry-copy h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
+.entry-copy p:nth-of-type(2){display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.entry-copy img{max-height:280px;object-fit:cover}
+.pkg-body{padding:20px}
+.addons{gap:12px}
+.founder-copy p{margin:0 0 14px}
+.spec-list li{line-height:1.6;margin:6px 0}
+.feature p,.tile p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.7}
+@media(max-width:640px){.tab-panel section{padding-top:48px;padding-bottom:48px}.sec-head{margin-bottom:30px}.svc-body{padding:22px}.entry-copy img{max-height:200px}}
+</style>
+<script id="clean-premium-29dec-js">
+(function(){
+  function toggleBtn(labelOpen,labelClose,onToggle){
+    var b=document.createElement('button');b.type='button';b.className='clean-showall';b.textContent=labelOpen;
+    var open=false;b.addEventListener('click',function(){open=!open;onToggle(open);b.textContent=open?labelClose:labelOpen;b.setAttribute('aria-expanded',open?'true':'false');});
+    b.setAttribute('aria-expanded','false');return b;
+  }
+  // Blog: latest 6 first, all 19 stay on the page behind one button
+  var entries=[].slice.call(document.querySelectorAll('#blog .dated-entry'));
+  if(entries.length>6){
+    var extra=entries.slice(6);extra.forEach(function(e){e.classList.add('clean-hidden');});
+    var host=document.querySelector('#blog .dated-entries');
+    if(host){host.parentNode.insertBefore(toggleBtn('Show all articles','Show fewer articles',function(open){extra.forEach(function(e){e.classList.toggle('clean-hidden',!open);});}),host.nextSibling);}
+  }
+  // Packages: first 3 per group first, rest behind one button per group
+  document.querySelectorAll('#pricing .pkgs').forEach(function(grid){
+    var pkgs=[].slice.call(grid.querySelectorAll(':scope > .pkg'));
+    if(pkgs.length>3){
+      var rest=pkgs.slice(3);rest.forEach(function(e){e.classList.add('clean-hidden');});
+      grid.parentNode.insertBefore(toggleBtn('Show all packages','Show fewer packages',function(open){rest.forEach(function(e){e.classList.toggle('clean-hidden',!open);});}),grid.nextSibling);
+    }
+  });
+  // Services + team: short first view, full text/list on tap — nothing deleted
+  document.querySelectorAll('.svc-body,.founder-copy').forEach(function(box){
+    var items=[].slice.call(box.querySelectorAll('ul li'));
+    var paras=[].slice.call(box.querySelectorAll(':scope > p'));
+    var hide=items.slice(3).concat(paras.slice(2));
+    if(!hide.length && box.classList.contains('svc-body')){/* paragraph clamp only */}
+    if(hide.length){
+      hide.forEach(function(e){e.classList.add('clean-hidden');});
+      var b=document.createElement('button');b.type='button';b.className='clean-more';b.textContent='More +';b.setAttribute('aria-expanded','false');
+      b.addEventListener('click',function(){
+        var open=b.getAttribute('aria-expanded')==='true';
+        hide.forEach(function(e){e.classList.toggle('clean-hidden',open);});
+        box.classList.toggle('clean-expanded',!open);
+        b.textContent=open?'More +':'Less –';b.setAttribute('aria-expanded',open?'false':'true');
+      });
+      box.appendChild(b);
+    }
+  });
+})();
+</script>
 </body>
 </html>
